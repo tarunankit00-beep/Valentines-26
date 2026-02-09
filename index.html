@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hey Ambii 💗</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<audio id="bgMusic" loop>
+  <source src="song.mp3" type="audio/mpeg">
+  Your browser does not support audio.
+</audio>
+<body>
+
+  <div id="app">
+
+    <!-- INTRO -->
+    <div id="intro">
+      <h1 id="introTitle">Hi Ambii 💌</h1>
+      <p id="introSub">Let’s travel back in time… ✨</p>
+
+      <div class="buttons">
+        <button id="startYes">Okay Anki 😁 </button>
+        <button id="startNo">Should I already regret this 😭</button>
+      </div>
+    </div>
+
+    <!-- STORY -->
+    <div id="story" class="hidden">
+      <p id="storyText"></p>
+
+      <div class="buttons">
+        <button id="yesBtn">Okayyy😁</button>
+        <button id="noBtn">Overthink karunga 🤯</button>
+      </div>
+    </div>
+
+    <!-- OOPS -->
+    <div id="ouch" class="hidden">
+      <p class="ouchText">Ouch 🤕 headache ho raha hai</p>
+      <button id="recoverBtn">Okay fine continue 😮‍💨</button>
+    </div>
+
+    <!-- CONFESSION -->
+    <div id="confession" class="hidden">
+      <p class="confessionText">
+        I have been holding myself back from saying this for a while now, but…  
+        <br><br>
+        I love you so so so much ambiii 💗
+      </p>
+      <button id="finalBtn">Tell me more 🫠</button>
+    </div>
+
+    <!-- LAST PAGE TITLE (HIDDEN BY DEFAULT) -->
+    <h1 class="lastPageTitle">True Story 🍅🫑</h1>
+
+    <!-- FINAL MESSAGE -->
+    <div id="final" class="hidden">
+      <div class="finalText">
+        I love you.  
+        I love you.  
+        I love love love you.  
+
+        <br><br>
+
+        But since current anki is not allowed (or able) to say this right now, first-year anki is here because clearly you kids need some schooling huh  
+        and I am here to say what he’s felt for quite a while now.
+
+        <br><br>
+
+        I know current Anki struggles to say things sometimes,  
+        and I know things have been difficult for the both of you.  
+        So first-year Anki showed up to say it honestly, because i am no phattu.
+
+        <br><br>
+
+        I know I haven’t loved you perfectly.  
+        Sometimes I’ve been selfish, sometimes complicated.  
+        but I think it’s because I don’t know how to love anyone  
+        the way I love you, it’s just an Anki–Ambi thing,and honestly I love that.
+
+        <br><br>
+
+        I also know things have been over the place lately and wayy too complicated, so today I want to promise you something simple.
+
+        <br><br>
+
+        I’m going to love you, irregardless.  
+        No matter what happens, no conditions, no expectations, no pressure.
+
+        <br><br>
+
+        You don’t have to earn it.  
+        You don’t have to return it.  
+        It’s yours. Always and Always
+
+        <br><br>
+
+        But I want you there only if you want to be,  
+        fully, honestly, with all your heart.  
+        If I’m lucky enough, that would mean everything.  
+        Even if I’m not, I’ll still love you… a little more each day.
+
+        <br><br>
+
+        And maybe, just maybe, you should give current Anki a chance hehe  
+        I know he’s annoying, a little stupid, and very complicated.  
+        But ma’am… does he love you like they do in the movies,  
+        Like how they describe love in books.  
+        <br><br>
+        He's so much in love its ineffable (No bias whatsoever 😌)
+        But thats not for you to worry about, you are gonna get it in whatever way you want, i promise to love you in the most unselfish way possible.
+      
+        <br><br>
+
+        I even checked with post-MBA Anki.  
+        Same guy. Same feelings. Still head over heels for Ambi, iska kuch nahi hone vaala hai
+
+        <br><br>
+
+        If I had to explain you to someone, I would say you are very much like gravity (just not quanitifiable),     constantly attracting me towards yourself, no matter where you go, no matter where I am, even if its beyond the karman line, except i dont think i ll ever attain the escape velocity to go away.
+
+       <br><br>
+
+       You are my Entrainment theory, my nash equilibrium, my exponential graph, my going concern, my philips curve (except its a graph of my will to survive and longitudnal distance between you and me), and every other, boring, nerdy, annoying things that make me. You are everything I am made up of (technically also true since we are all made up of mostly stardust but i am deviating from the point)
+
+        <br><br>
+
+        So yes, This isn’t just a Valentine’s thing.  
+        It’s a forever thing, no matter what happens. If i am lucky enough, i ll get to call you my valentine for the rest of my life, and even if not, I ll be in love with the cutest girl i have ever seen.
+
+        <br><br>
+        zyada bore nahi karunga, all i want to say is:
+        All the Ankís will always love all the Ambís 💗  
+        I promise to always make things better, Today and always. 
+        Happy Valentines day Ambi <3
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Show last page title when final section is displayed
+    const finalSection = document.getElementById('final');
+    const lastPageTitle = document.querySelector('.lastPageTitle');
+
+    function showFinal() {
+      finalSection.classList.remove('hidden');
+      lastPageTitle.style.display = 'block';
+    }
+
+    // Example: attach this to your existing finalBtn click
+    const finalBtn = document.getElementById('finalBtn');
+    finalBtn.addEventListener('click', showFinal);
+  </script>
+</body>
+</html>

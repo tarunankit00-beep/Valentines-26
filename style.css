@@ -1,0 +1,102 @@
+
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Background image with gradient overlay */
+  background: linear-gradient(135deg, rgba(255,228,234,0.6), rgba(255,240,245,0.6)), url("./images/bg.jpeg");
+  background-size: 90% auto;  /* slightly zoomed out horizontally */
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+
+#app {
+  max-width: 720px;
+  padding: 40px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #4b2c34;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  border: none;
+  padding: 12px 22px;
+  margin: 8px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #ff7a90;
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 122, 144, 0.4);
+}
+
+.hidden {
+  display: none;
+}
+
+.ouchText {
+  font-size: 22px;
+}
+
+.finalText {
+  text-align: left;
+  white-space: pre-line;
+  font-size: 17px;
+}
+
+.finalText {
+  white-space: pre-line;
+}
+
+/* Hide last page title by default */
+.lastPageTitle {
+  display: none;
+}
+
+/* Style when shown */
+.lastPageTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  color: #ff4f81;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
