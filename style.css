@@ -9,7 +9,7 @@ body {
   justify-content: center;
 
   /* Background image with gradient overlay */
-  background: linear-gradient(135deg, rgba(255,228,234,0.6), rgba(255,240,245,0.6)), url("./images/bg.jpeg");
+  background: linear-gradient(135deg, rgba(255,228,234,0.6), rgba(255,240,245,0.6)), url("./bg.jpeg");
   background-size: 90% auto;  /* slightly zoomed out horizontally */
   background-position: center;
   background-repeat: no-repeat;
@@ -99,4 +99,5 @@ button:hover {
   margin-bottom: 30px;
   text-shadow: 2px 2px 10px rgba(0,0,0,0.2);
 }
+
 
